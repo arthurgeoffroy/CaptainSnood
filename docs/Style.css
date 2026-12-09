@@ -29,28 +29,37 @@
 			}
 			header img {
 				float: left;
-				width: 109px;
+				object-fit: contain;
+				width: 200px;
 				height: 100px;
-				padding-left: 47px;
+				padding-left: 0px;
 			}
 			header ul {
 				width: 100%;
 				display: flex;
 				justify-content: center;
 				align-items: center;
-				margin-right: 156px;
+				padding: 0;
+				font-size: 22px;
+			}
+			header #pagecontact {
+				width: 200px;
+				padding: 0;
+				display: flex;
+				justify-content: center;
+				align-items: center;
 				font-size: 22px;
 			}
 			ul li {
 				list-style-type: none;
 			}	
-			header ul li a {
+			header a {
 				font-weight: 600;
 				color: #f6f5f8;
 				display: block;
 				padding: 0px 40px;
 			}
-			ul li a:hover {
+			a:hover {
 				color: #ab66ff;
 			}
 			footer {
