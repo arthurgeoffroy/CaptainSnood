@@ -114,9 +114,15 @@
 
 
 			#logo0 {
-				display: block;
-				margin-left: auto;
-				margin-right: auto;
+				display: flex;
+				float: left;
+				margin-left: 5%;
+			}
+			#textindex {
+				display: flex;
+				flex-direction: column;
+				margin-top: 200px;
+				max-width: 50%;
 			}
 			#demoreel {
 				display: block;
